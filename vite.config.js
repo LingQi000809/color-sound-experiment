@@ -3,5 +3,5 @@ import react from '@vitejs/plugin-react'
 
 export default defineConfig({
     plugins: [react()],
-    base: "/color-sound-experiment",
+    base: "/color-sound-experiment/",
 })

@@ -6,15 +6,15 @@ const INSTRUMENTS = ["clarinet", "violin", "trombone"];
 const REGISTERS = ["low", "mid", "high"];
 
 const AUDIO_FILES = {
-  clarinet_low:  "/audio/clarinet_low.wav",
-  clarinet_mid:  "/audio/clarinet_mid.wav",
-  clarinet_high: "/audio/clarinet_high.wav",
-  violin_low:    "/audio/violin_low.wav",
-  violin_mid:    "/audio/violin_mid.wav",
-  violin_high:   "/audio/violin_high.wav",
-  trombone_low:  "/audio/trombone_low.wav",
-  trombone_mid:  "/audio/trombone_mid.wav",
-  trombone_high: "/audio/trombone_high.wav",
+  clarinet_low:  "/color-sound-experiment/audio/clarinet_low.wav",
+  clarinet_mid:  "/color-sound-experiment/audio/clarinet_mid.wav",
+  clarinet_high: "/color-sound-experiment/audio/clarinet_high.wav",
+  violin_low:    "/color-sound-experiment/audio/violin_low.wav",
+  violin_mid:    "/color-sound-experiment/audio/violin_mid.wav",
+  violin_high:   "/color-sound-experiment/audio/violin_high.wav",
+  trombone_low:  "/color-sound-experiment/audio/trombone_low.wav",
+  trombone_mid:  "/color-sound-experiment/audio/trombone_mid.wav",
+  trombone_high: "/color-sound-experiment/audio/trombone_high.wav",
 };
 
 function generateTrials() {
